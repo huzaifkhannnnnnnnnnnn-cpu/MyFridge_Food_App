@@ -1,0 +1,584 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		5203675B2F75AF2200920FCB /* MyFridge_Food_AppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5203675A2F75AF2200920FCB /* MyFridge_Food_AppApp.swift */; };
+		5203675D2F75AF2200920FCB /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5203675C2F75AF2200920FCB /* ContentView.swift */; };
+		5203675F2F75AF2900920FCB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5203675E2F75AF2900920FCB /* Assets.xcassets */; };
+		520367622F75AF2900920FCB /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 520367612F75AF2900920FCB /* Preview Assets.xcassets */; };
+		5203676C2F75AF2A00920FCB /* MyFridge_Food_AppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5203676B2F75AF2A00920FCB /* MyFridge_Food_AppTests.swift */; };
+		520367762F75AF2A00920FCB /* MyFridge_Food_AppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 520367752F75AF2A00920FCB /* MyFridge_Food_AppUITests.swift */; };
+		520367782F75AF2A00920FCB /* MyFridge_Food_AppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 520367772F75AF2A00920FCB /* MyFridge_Food_AppUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		520367682F75AF2A00920FCB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5203674F2F75AF2200920FCB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 520367562F75AF2200920FCB;
+			remoteInfo = MyFridge_Food_App;
+		};
+		520367722F75AF2A00920FCB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5203674F2F75AF2200920FCB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 520367562F75AF2200920FCB;
+			remoteInfo = MyFridge_Food_App;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		520367572F75AF2200920FCB /* MyFridge_Food_App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyFridge_Food_App.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5203675A2F75AF2200920FCB /* MyFridge_Food_AppApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyFridge_Food_AppApp.swift; sourceTree = "<group>"; };
+		5203675C2F75AF2200920FCB /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		5203675E2F75AF2900920FCB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		520367612F75AF2900920FCB /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		520367672F75AF2A00920FCB /* MyFridge_Food_AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyFridge_Food_AppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5203676B2F75AF2A00920FCB /* MyFridge_Food_AppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyFridge_Food_AppTests.swift; sourceTree = "<group>"; };
+		520367712F75AF2A00920FCB /* MyFridge_Food_AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyFridge_Food_AppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		520367752F75AF2A00920FCB /* MyFridge_Food_AppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyFridge_Food_AppUITests.swift; sourceTree = "<group>"; };
+		520367772F75AF2A00920FCB /* MyFridge_Food_AppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyFridge_Food_AppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		520367542F75AF2200920FCB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		520367642F75AF2A00920FCB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5203676E2F75AF2A00920FCB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5203674E2F75AF2200920FCB = {
+			isa = PBXGroup;
+			children = (
+				520367592F75AF2200920FCB /* MyFridge_Food_App */,
+				5203676A2F75AF2A00920FCB /* MyFridge_Food_AppTests */,
+				520367742F75AF2A00920FCB /* MyFridge_Food_AppUITests */,
+				520367582F75AF2200920FCB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		520367582F75AF2200920FCB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				520367572F75AF2200920FCB /* MyFridge_Food_App.app */,
+				520367672F75AF2A00920FCB /* MyFridge_Food_AppTests.xctest */,
+				520367712F75AF2A00920FCB /* MyFridge_Food_AppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		520367592F75AF2200920FCB /* MyFridge_Food_App */ = {
+			isa = PBXGroup;
+			children = (
+				5203675A2F75AF2200920FCB /* MyFridge_Food_AppApp.swift */,
+				5203675C2F75AF2200920FCB /* ContentView.swift */,
+				5203675E2F75AF2900920FCB /* Assets.xcassets */,
+				520367602F75AF2900920FCB /* Preview Content */,
+			);
+			path = MyFridge_Food_App;
+			sourceTree = "<group>";
+		};
+		520367602F75AF2900920FCB /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				520367612F75AF2900920FCB /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		5203676A2F75AF2A00920FCB /* MyFridge_Food_AppTests */ = {
+			isa = PBXGroup;
+			children = (
+				5203676B2F75AF2A00920FCB /* MyFridge_Food_AppTests.swift */,
+			);
+			path = MyFridge_Food_AppTests;
+			sourceTree = "<group>";
+		};
+		520367742F75AF2A00920FCB /* MyFridge_Food_AppUITests */ = {
+			isa = PBXGroup;
+			children = (
+				520367752F75AF2A00920FCB /* MyFridge_Food_AppUITests.swift */,
+				520367772F75AF2A00920FCB /* MyFridge_Food_AppUITestsLaunchTests.swift */,
+			);
+			path = MyFridge_Food_AppUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		520367562F75AF2200920FCB /* MyFridge_Food_App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5203677B2F75AF2A00920FCB /* Build configuration list for PBXNativeTarget "MyFridge_Food_App" */;
+			buildPhases = (
+				520367532F75AF2200920FCB /* Sources */,
+				520367542F75AF2200920FCB /* Frameworks */,
+				520367552F75AF2200920FCB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MyFridge_Food_App;
+			productName = MyFridge_Food_App;
+			productReference = 520367572F75AF2200920FCB /* MyFridge_Food_App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		520367662F75AF2A00920FCB /* MyFridge_Food_AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5203677E2F75AF2A00920FCB /* Build configuration list for PBXNativeTarget "MyFridge_Food_AppTests" */;
+			buildPhases = (
+				520367632F75AF2A00920FCB /* Sources */,
+				520367642F75AF2A00920FCB /* Frameworks */,
+				520367652F75AF2A00920FCB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				520367692F75AF2A00920FCB /* PBXTargetDependency */,
+			);
+			name = MyFridge_Food_AppTests;
+			productName = MyFridge_Food_AppTests;
+			productReference = 520367672F75AF2A00920FCB /* MyFridge_Food_AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		520367702F75AF2A00920FCB /* MyFridge_Food_AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 520367812F75AF2A00920FCB /* Build configuration list for PBXNativeTarget "MyFridge_Food_AppUITests" */;
+			buildPhases = (
+				5203676D2F75AF2A00920FCB /* Sources */,
+				5203676E2F75AF2A00920FCB /* Frameworks */,
+				5203676F2F75AF2A00920FCB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				520367732F75AF2A00920FCB /* PBXTargetDependency */,
+			);
+			name = MyFridge_Food_AppUITests;
+			productName = MyFridge_Food_AppUITests;
+			productReference = 520367712F75AF2A00920FCB /* MyFridge_Food_AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5203674F2F75AF2200920FCB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1320;
+				LastUpgradeCheck = 1320;
+				TargetAttributes = {
+					520367562F75AF2200920FCB = {
+						CreatedOnToolsVersion = 13.2.1;
+					};
+					520367662F75AF2A00920FCB = {
+						CreatedOnToolsVersion = 13.2.1;
+						TestTargetID = 520367562F75AF2200920FCB;
+					};
+					520367702F75AF2A00920FCB = {
+						CreatedOnToolsVersion = 13.2.1;
+						TestTargetID = 520367562F75AF2200920FCB;
+					};
+				};
+			};
+			buildConfigurationList = 520367522F75AF2200920FCB /* Build configuration list for PBXProject "MyFridge_Food_App" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 5203674E2F75AF2200920FCB;
+			productRefGroup = 520367582F75AF2200920FCB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				520367562F75AF2200920FCB /* MyFridge_Food_App */,
+				520367662F75AF2A00920FCB /* MyFridge_Food_AppTests */,
+				520367702F75AF2A00920FCB /* MyFridge_Food_AppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		520367552F75AF2200920FCB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				520367622F75AF2900920FCB /* Preview Assets.xcassets in Resources */,
+				5203675F2F75AF2900920FCB /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		520367652F75AF2A00920FCB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5203676F2F75AF2A00920FCB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		520367532F75AF2200920FCB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5203675D2F75AF2200920FCB /* ContentView.swift in Sources */,
+				5203675B2F75AF2200920FCB /* MyFridge_Food_AppApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		520367632F75AF2A00920FCB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5203676C2F75AF2A00920FCB /* MyFridge_Food_AppTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5203676D2F75AF2A00920FCB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				520367762F75AF2A00920FCB /* MyFridge_Food_AppUITests.swift in Sources */,
+				520367782F75AF2A00920FCB /* MyFridge_Food_AppUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		520367692F75AF2A00920FCB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 520367562F75AF2200920FCB /* MyFridge_Food_App */;
+			targetProxy = 520367682F75AF2A00920FCB /* PBXContainerItemProxy */;
+		};
+		520367732F75AF2A00920FCB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 520367562F75AF2200920FCB /* MyFridge_Food_App */;
+			targetProxy = 520367722F75AF2A00920FCB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		520367792F75AF2A00920FCB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		5203677A2F75AF2A00920FCB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5203677C2F75AF2A00920FCB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"MyFridge_Food_App/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "SWS.MyFridge-Food-App";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5203677D2F75AF2A00920FCB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"MyFridge_Food_App/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "SWS.MyFridge-Food-App";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5203677F2F75AF2A00920FCB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "SWS.MyFridge-Food-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MyFridge_Food_App.app/MyFridge_Food_App";
+			};
+			name = Debug;
+		};
+		520367802F75AF2A00920FCB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "SWS.MyFridge-Food-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MyFridge_Food_App.app/MyFridge_Food_App";
+			};
+			name = Release;
+		};
+		520367822F75AF2A00920FCB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "SWS.MyFridge-Food-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MyFridge_Food_App;
+			};
+			name = Debug;
+		};
+		520367832F75AF2A00920FCB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "SWS.MyFridge-Food-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = MyFridge_Food_App;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		520367522F75AF2200920FCB /* Build configuration list for PBXProject "MyFridge_Food_App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				520367792F75AF2A00920FCB /* Debug */,
+				5203677A2F75AF2A00920FCB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5203677B2F75AF2A00920FCB /* Build configuration list for PBXNativeTarget "MyFridge_Food_App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5203677C2F75AF2A00920FCB /* Debug */,
+				5203677D2F75AF2A00920FCB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5203677E2F75AF2A00920FCB /* Build configuration list for PBXNativeTarget "MyFridge_Food_AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5203677F2F75AF2A00920FCB /* Debug */,
+				520367802F75AF2A00920FCB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		520367812F75AF2A00920FCB /* Build configuration list for PBXNativeTarget "MyFridge_Food_AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				520367822F75AF2A00920FCB /* Debug */,
+				520367832F75AF2A00920FCB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5203674F2F75AF2200920FCB /* Project object */;
+}
