@@ -8,10 +8,10 @@
 import SwiftUI
 
 @main
-struct MyFridge_Food_AppApp: App {
+struct MyFridgeApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            LoginView()
         }
     }
 }

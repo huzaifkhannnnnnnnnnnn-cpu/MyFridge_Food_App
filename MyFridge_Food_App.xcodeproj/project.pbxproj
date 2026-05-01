@@ -14,6 +14,29 @@
 		5203676C2F75AF2A00920FCB /* MyFridge_Food_AppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5203676B2F75AF2A00920FCB /* MyFridge_Food_AppTests.swift */; };
 		520367762F75AF2A00920FCB /* MyFridge_Food_AppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 520367752F75AF2A00920FCB /* MyFridge_Food_AppUITests.swift */; };
 		520367782F75AF2A00920FCB /* MyFridge_Food_AppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 520367772F75AF2A00920FCB /* MyFridge_Food_AppUITestsLaunchTests.swift */; };
+		520367852F75AF6400920FCB /* ApiService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 520367842F75AF6400920FCB /* ApiService.swift */; };
+		520367872F75AFA700920FCB /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 520367862F75AFA700920FCB /* LoginView.swift */; };
+		520367892F75AFEE00920FCB /* SignupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 520367882F75AFEE00920FCB /* SignupView.swift */; };
+		5203678B2F76620D00920FCB /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5203678A2F76620D00920FCB /* HomeView.swift */; };
+		5203678F2F7662B000920FCB /* FridgeItemRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5203678E2F7662B000920FCB /* FridgeItemRow.swift */; };
+		520367912F7684CB00920FCB /* FirstTimeSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 520367902F7684CB00920FCB /* FirstTimeSetupView.swift */; };
+		520367932F7685EF00920FCB /* DeleteItemDialog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 520367922F7685EF00920FCB /* DeleteItemDialog.swift */; };
+		520367952F76872E00920FCB /* EditItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 520367942F76872E00920FCB /* EditItemView.swift */; };
+		520367972F76891A00920FCB /* AddItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 520367962F76891A00920FCB /* AddItemView.swift */; };
+		520367992F768A2000920FCB /*  MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 520367982F768A2000920FCB /*  MainView.swift */; };
+		5203679B2F8E617B00920FCB /* RecipesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5203679A2F8E617B00920FCB /* RecipesView.swift */; };
+		5203679D2F8E62B100920FCB /* RecipeHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5203679C2F8E62B100920FCB /* RecipeHelper.swift */; };
+		5203679F2F8E630100920FCB /* RecipeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5203679E2F8E630100920FCB /* RecipeDetailView.swift */; };
+		520367A12F8E632400920FCB /* MissingPopupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 520367A02F8E632400920FCB /* MissingPopupView.swift */; };
+		520367A32F8EC50A00920FCB /* MissingIngredientsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 520367A22F8EC50A00920FCB /* MissingIngredientsView.swift */; };
+		520367A52F90E6C800920FCB /* ShoppingListScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 520367A42F90E6C800920FCB /* ShoppingListScreen.swift */; };
+		520367A72F90EDB100920FCB /* ActivityLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 520367A62F90EDB100920FCB /* ActivityLog.swift */; };
+		520367A92F90F4C700920FCB /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 520367A82F90F4C700920FCB /* RootView.swift */; };
+		520367AB2F90F52A00920FCB /* HistoryScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 520367AA2F90F52A00920FCB /* HistoryScreen.swift */; };
+		520367AD2F90FA4100920FCB /* JoinFridgeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 520367AC2F90FA4100920FCB /* JoinFridgeScreen.swift */; };
+		520367AF2F90FA6300920FCB /* CreateFridgeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 520367AE2F90FA6300920FCB /* CreateFridgeScreen.swift */; };
+		520367B12F911DE200920FCB /* FridgeUsersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 520367B02F911DE200920FCB /* FridgeUsersView.swift */; };
+		520367B32F9126B400920FCB /* SelectFridgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 520367B22F9126B400920FCB /* SelectFridgeView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -44,6 +67,29 @@
 		520367712F75AF2A00920FCB /* MyFridge_Food_AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyFridge_Food_AppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		520367752F75AF2A00920FCB /* MyFridge_Food_AppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyFridge_Food_AppUITests.swift; sourceTree = "<group>"; };
 		520367772F75AF2A00920FCB /* MyFridge_Food_AppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyFridge_Food_AppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		520367842F75AF6400920FCB /* ApiService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApiService.swift; sourceTree = "<group>"; };
+		520367862F75AFA700920FCB /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		520367882F75AFEE00920FCB /* SignupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignupView.swift; sourceTree = "<group>"; };
+		5203678A2F76620D00920FCB /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		5203678E2F7662B000920FCB /* FridgeItemRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FridgeItemRow.swift; sourceTree = "<group>"; };
+		520367902F7684CB00920FCB /* FirstTimeSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirstTimeSetupView.swift; sourceTree = "<group>"; };
+		520367922F7685EF00920FCB /* DeleteItemDialog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeleteItemDialog.swift; sourceTree = "<group>"; };
+		520367942F76872E00920FCB /* EditItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditItemView.swift; sourceTree = "<group>"; };
+		520367962F76891A00920FCB /* AddItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddItemView.swift; sourceTree = "<group>"; };
+		520367982F768A2000920FCB /*  MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = " MainView.swift"; sourceTree = "<group>"; };
+		5203679A2F8E617B00920FCB /* RecipesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipesView.swift; sourceTree = "<group>"; };
+		5203679C2F8E62B100920FCB /* RecipeHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeHelper.swift; sourceTree = "<group>"; };
+		5203679E2F8E630100920FCB /* RecipeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeDetailView.swift; sourceTree = "<group>"; };
+		520367A02F8E632400920FCB /* MissingPopupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MissingPopupView.swift; sourceTree = "<group>"; };
+		520367A22F8EC50A00920FCB /* MissingIngredientsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MissingIngredientsView.swift; sourceTree = "<group>"; };
+		520367A42F90E6C800920FCB /* ShoppingListScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShoppingListScreen.swift; sourceTree = "<group>"; };
+		520367A62F90EDB100920FCB /* ActivityLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityLog.swift; sourceTree = "<group>"; };
+		520367A82F90F4C700920FCB /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		520367AA2F90F52A00920FCB /* HistoryScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryScreen.swift; sourceTree = "<group>"; };
+		520367AC2F90FA4100920FCB /* JoinFridgeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JoinFridgeScreen.swift; sourceTree = "<group>"; };
+		520367AE2F90FA6300920FCB /* CreateFridgeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateFridgeScreen.swift; sourceTree = "<group>"; };
+		520367B02F911DE200920FCB /* FridgeUsersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FridgeUsersView.swift; sourceTree = "<group>"; };
+		520367B22F9126B400920FCB /* SelectFridgeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectFridgeView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -95,9 +141,32 @@
 			isa = PBXGroup;
 			children = (
 				5203675A2F75AF2200920FCB /* MyFridge_Food_AppApp.swift */,
+				5203679C2F8E62B100920FCB /* RecipeHelper.swift */,
+				5203679A2F8E617B00920FCB /* RecipesView.swift */,
+				520367962F76891A00920FCB /* AddItemView.swift */,
 				5203675C2F75AF2200920FCB /* ContentView.swift */,
 				5203675E2F75AF2900920FCB /* Assets.xcassets */,
 				520367602F75AF2900920FCB /* Preview Content */,
+				520367842F75AF6400920FCB /* ApiService.swift */,
+				520367862F75AFA700920FCB /* LoginView.swift */,
+				520367882F75AFEE00920FCB /* SignupView.swift */,
+				5203678A2F76620D00920FCB /* HomeView.swift */,
+				5203678E2F7662B000920FCB /* FridgeItemRow.swift */,
+				520367902F7684CB00920FCB /* FirstTimeSetupView.swift */,
+				520367922F7685EF00920FCB /* DeleteItemDialog.swift */,
+				520367942F76872E00920FCB /* EditItemView.swift */,
+				520367982F768A2000920FCB /*  MainView.swift */,
+				5203679E2F8E630100920FCB /* RecipeDetailView.swift */,
+				520367A02F8E632400920FCB /* MissingPopupView.swift */,
+				520367A22F8EC50A00920FCB /* MissingIngredientsView.swift */,
+				520367A42F90E6C800920FCB /* ShoppingListScreen.swift */,
+				520367A62F90EDB100920FCB /* ActivityLog.swift */,
+				520367A82F90F4C700920FCB /* RootView.swift */,
+				520367AC2F90FA4100920FCB /* JoinFridgeScreen.swift */,
+				520367AA2F90F52A00920FCB /* HistoryScreen.swift */,
+				520367AE2F90FA6300920FCB /* CreateFridgeScreen.swift */,
+				520367B02F911DE200920FCB /* FridgeUsersView.swift */,
+				520367B22F9126B400920FCB /* SelectFridgeView.swift */,
 			);
 			path = MyFridge_Food_App;
 			sourceTree = "<group>";
@@ -258,7 +327,30 @@
 			buildActionMask = 2147483647;
 			files = (
 				5203675D2F75AF2200920FCB /* ContentView.swift in Sources */,
+				5203679F2F8E630100920FCB /* RecipeDetailView.swift in Sources */,
+				520367B32F9126B400920FCB /* SelectFridgeView.swift in Sources */,
+				520367AF2F90FA6300920FCB /* CreateFridgeScreen.swift in Sources */,
 				5203675B2F75AF2200920FCB /* MyFridge_Food_AppApp.swift in Sources */,
+				520367992F768A2000920FCB /*  MainView.swift in Sources */,
+				520367A92F90F4C700920FCB /* RootView.swift in Sources */,
+				520367932F7685EF00920FCB /* DeleteItemDialog.swift in Sources */,
+				5203678F2F7662B000920FCB /* FridgeItemRow.swift in Sources */,
+				5203679D2F8E62B100920FCB /* RecipeHelper.swift in Sources */,
+				520367872F75AFA700920FCB /* LoginView.swift in Sources */,
+				520367A72F90EDB100920FCB /* ActivityLog.swift in Sources */,
+				5203678B2F76620D00920FCB /* HomeView.swift in Sources */,
+				520367A52F90E6C800920FCB /* ShoppingListScreen.swift in Sources */,
+				520367852F75AF6400920FCB /* ApiService.swift in Sources */,
+				520367B12F911DE200920FCB /* FridgeUsersView.swift in Sources */,
+				520367AB2F90F52A00920FCB /* HistoryScreen.swift in Sources */,
+				520367A12F8E632400920FCB /* MissingPopupView.swift in Sources */,
+				5203679B2F8E617B00920FCB /* RecipesView.swift in Sources */,
+				520367AD2F90FA4100920FCB /* JoinFridgeScreen.swift in Sources */,
+				520367952F76872E00920FCB /* EditItemView.swift in Sources */,
+				520367A32F8EC50A00920FCB /* MissingIngredientsView.swift in Sources */,
+				520367972F76891A00920FCB /* AddItemView.swift in Sources */,
+				520367912F7684CB00920FCB /* FirstTimeSetupView.swift in Sources */,
+				520367892F75AFEE00920FCB /* SignupView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
